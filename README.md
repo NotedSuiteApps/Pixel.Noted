@@ -12,6 +12,12 @@ This repository holds the **direct-download releases**. The source code is priva
 
 **[Download the latest version](https://github.com/NotedSuiteApps/Pixel.Noted/releases/latest)**: open the DMG and drag Pixel.Noted to Applications.
 
+Or with Homebrew:
+
+```bash
+brew install --cask notedsuiteapps/tap/pixel-noted
+```
+
 Requires macOS 26 Tahoe or later on Apple silicon.
 
 ## Free trial, then $9.99 once
